@@ -160,9 +160,9 @@ class DFSTable:
         self.start = start
 
         # Start DFS
-        # The root uses NIL_COORD as a sentinel parent.
+        # The root uses None as a sentinel parent.
         t = 0
-        stack: list[tuple[Coord, Coord]] = [(self.NIL_COORD, start)]
+        stack: list[tuple[Coord | None, Coord]] = [(None, start)]
 
         while stack:
             parent, u = stack.pop()
@@ -172,7 +172,7 @@ class DFSTable:
                 self.low[parent] = min(self.low[parent], self.num[u])
                 continue
 
-            if parent != self.NIL_COORD:
+            if parent is not None:
                 self.son[parent].append(u)
             self.tps.append(u)
             self.num[u] = self.low[u] = t
