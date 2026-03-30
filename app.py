@@ -31,7 +31,7 @@ if __name__ == "__main__":
         "-N",
         "--num-agents",
         type=int,
-        default=300,
+        default=1000,
     )
     parser.add_argument(
         "-o",

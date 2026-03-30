@@ -88,16 +88,6 @@ Then, the output plan is written to `output.txt`.
 
 You can also specify the input files and parameters explicitly.
 
-```bash
-python app.py \
-  --map-file assets/random-32-32-20.map \
-  --scen-file assets/random-32-32-20-random-1-cu.scen \
-  --num-agents 100 \
-  --seed 0 \
-  --max-timestep 400 \
-  --output-file output.txt
-```
-
 ### Command-line Arguments
 
 * `--map-file`, `-m`: path to the grid map file
